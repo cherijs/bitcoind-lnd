@@ -1,3 +1,5 @@
+
+
 # Regtest
 
 `docker-compose up -d`
@@ -12,7 +14,7 @@ docker-compose restart lnd
 docker exec -i -t lnd bash
 ```
 
-##### check wallet ballance
+##### check wallet balance
 
 $lnd `lncli -n=regtest walletbalance`
 
@@ -137,7 +139,6 @@ Now Alice have 1 bitcoin ;)
 ## We have 3 lnd nodes lnd | bob | alice
 Now we can make channels...
 ----
-
 
 
 
